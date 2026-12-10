@@ -20,28 +20,14 @@
     for (const e of entries) {
       if (!e.isIntersecting) continue;
       e.target.classList.add('in');
-      if (e.target.matches('[data-count]')) count(e.target);
       io.unobserve(e.target);
     }
   }, { threshold: 0.15 });
-  $$('[data-reveal], [data-split], .pcard, [data-count]').forEach((el) => {
+  $$('[data-reveal], [data-split], .pcard').forEach((el) => {
     if (el.dataset.d) el.style.setProperty('--d', el.dataset.d);
     io.observe(el);
   });
 
-  function count(el) {
-    const to = Number(el.dataset.count);
-    if (!motion) return;
-    const start = performance.now();
-    const fmt = (n) => (el.dataset.prefix ?? '') + n + (el.dataset.suffix ?? '');
-    const tick = (now) => {
-      const p = Math.min((now - start) / 1400, 1);
-      el.textContent = fmt(Math.round(to * (1 - Math.pow(1 - p, 4))));
-      if (p < 1) requestAnimationFrame(tick);
-    };
-    el.textContent = fmt(0);
-    requestAnimationFrame(tick);
-  }
 
   // o fio: acompanha a rolagem e acende um LED em cada título de seção
   const wire = $('.wire');

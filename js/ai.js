@@ -1,4 +1,4 @@
-// IA: tabs de casos reais; os passos entram em sequência (todos visíveis com movimento reduzido).
+// processo: tabs de casos reais; os passos entram em sequência (todos visíveis com movimento reduzido).
 (() => {
   const motion = document.documentElement.classList.contains('motion');
   const rep = document.getElementById('replay');

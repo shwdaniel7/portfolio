@@ -51,13 +51,7 @@ section { position: relative; }
 .btn.primary:hover { background: color-mix(in srgb, var(--led) 88%, white); color: var(--on-led); }
 
 /* métricas */
-.metrics { padding-block: var(--s-6) var(--s-9); }
-.metrics ul { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-6) var(--s-5); }
-@media (min-width: 760px) { .metrics ul { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-.metrics li { padding-top: var(--s-4); box-shadow: 0 -1px 0 var(--line); }
 .z { font-family: var(--font-mono) !important; font-weight: 700 !important; }
-.metrics b { display: block; font: 800 clamp(2.8rem, 1.4rem + 4vw, 5rem)/1 var(--font-display); letter-spacing: -0.03em; }
-.metrics span { display: block; margin-top: var(--s-2); color: var(--muted); font-size: 0.95rem; max-width: 22ch; }
 
 /* seções */
 .work, .ai, .contact { padding-block: var(--s-9); }
