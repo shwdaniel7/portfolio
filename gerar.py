@@ -190,17 +190,18 @@ CDS = [
          ],
          figs=[(("osaka-pt.webp", "osaka-en.webp"), ("A TV vendendo orelhas de macaco", "The TV selling an iron-rich frying pan"))],
          links=[(("Baixar o patch", "Download the patch"), GH + "/osaka-simulator-patch/releases/latest"), (("Código no GitHub", "Code on GitHub"), GH + "/osaka-simulator-patch")]),
-    dict(id="teto", cat="TT-004", nome="teto-rice + teto-code", letreiro="TETO", jp="重音テト", cor="#ef3b52", ano="2026",
-         frase=("Meu Linux e meu terminal, com a Kasane Teto morando nos dois.", "My Linux and my terminal, with Kasane Teto living in both."),
-         feito="NixOS, Shell, TypeScript",
+    dict(id="teto", cat="TT-004", nome="Teto", obi="rice + code + tetoris", letreiro="TETO", jp="重音テト", cor="#ef3b52", ano="2026",
+         frase=("Meu Linux, meu terminal e um Tetris, com a Kasane Teto morando nos três.", "My Linux, my terminal and a Tetris, with Kasane Teto living in all three."),
+         feito="NixOS, Shell, TypeScript, C",
          itens=[
              (("teto-rice", "teto-rice"), ("A configuração do meu NixOS com niri, num ThinkPad X230 de 2012. Ela cumprimenta quando o terminal abre, com uma cara para cada hora do dia, avisa quando um comando demorado termina e fica tonta com a bateria abaixo de 15%.", "My NixOS and niri setup, on a 2012 ThinkPad X230. She greets you when the terminal opens, with a face for each time of day, tells you when a long command is done and gets dizzy below 15% battery.")),
              (("teto-code", "teto-code"), ("Um plugin que coloca ela em cima do prompt do Claude Code. Come pão enquanto um comando roda, leva susto quando algo falha e dorme se você sumir.", "A plugin that puts her above the Claude Code prompt. She eats bread while a command runs, gets a scare when something fails and falls asleep if you leave.")),
+             (("tetoris", "tetoris"), ("Um Tetris para o terminal, feito em C sem nenhuma biblioteca, para combinar com o rice. Ela comemora quando você limpa quatro linhas e entra em pânico quando a pilha sobe.", "A Tetris for the terminal, written in C with no libraries, to go with the rice. She cheers when you clear four lines and panics when the stack gets high.")),
              (("Detalhe", "Detail"), ("O cursor do mouse é desenhado em arquivos de texto e montado pelo Nix.", "The mouse cursor is drawn in text files and built by Nix.")),
-             (("Créditos", "Credits"), ("Os sprites do teto-code são do tetoOS, de saxxumm. A Teto é da TWINDRILL.", "The teto-code sprites come from tetoOS, by saxxumm. Teto belongs to TWINDRILL.")),
+             (("Créditos", "Credits"), ("Os sprites do teto-code e do tetoris são do tetoOS, de saxxumm. A Teto é da TWINDRILL.", "The teto-code and tetoris sprites come from tetoOS, by saxxumm. Teto belongs to TWINDRILL.")),
          ],
-         figs=[("teto-rice.webp", ("Meu desktop: clipe, cava e fastfetch", "My desktop: music video, cava and fastfetch")), ("teto-code.webp", ("Comendo pão enquanto o comando roda", "Eating bread while a command runs"))],
-         links=[(("teto-rice no GitHub", "teto-rice on GitHub"), GH + "/teto-rice"), (("teto-code no GitHub", "teto-code on GitHub"), GH + "/teto-code")]),
+         figs=[("teto-rice.webp", ("Meu desktop: clipe, cava e fastfetch", "My desktop: music video, cava and fastfetch")), ("teto-code.webp", ("Comendo pão enquanto o comando roda", "Eating bread while a command runs")), ("tetoris.webp", ("tetoris, no modo demonstração", "tetoris, in demo mode"))],
+         links=[(("teto-rice no GitHub", "teto-rice on GitHub"), GH + "/teto-rice"), (("teto-code no GitHub", "teto-code on GitHub"), GH + "/teto-code"), (("tetoris no GitHub", "tetoris on GitHub"), GH + "/tetoris")]),
 ]
 
 
